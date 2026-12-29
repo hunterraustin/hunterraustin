@@ -6,14 +6,11 @@ Outside work I build labs to go deeper on identity, network access control, and 
 
 ## Projects
 
-# Networking Projects
-
-- [Identity lab: Active Directory, RADIUS/802.1X, and Linux](https://github.com/hunterraustin/ad-radius-linux-identity-lab): Windows Server 2022 domain, Wi-Fi sign-in with domain accounts through NPS, and a Rocky Linux 9 host joined to AD.
+- [Identity lab: Active Directory, RADIUS/802.1X, and Linux](https://github.com/hunterraustin/ad-radius-linux-identity-lab): Windows Server 2022 domain, NPS RADIUS for PEAP Wi-Fi authentication on a Cisco access point, and a Rocky Linux 9 host joined to AD with realmd and SSSD.
 - [Hands-free Windows deployment with MDT and WDS](https://github.com/hunterraustin/Enterprise-Automated-Desktop-Deployment): PXE boot to a finished, domain-joined Windows install, plus the DHCP and PXE problems I had to solve along the way.
 - [Homelab](https://github.com/hunterraustin/homelab): index of my home network and server builds.
-  
-More networking labs (segmentation, routing, switching) land here as I build them.
+
 ## Contact
 
-# [LinkedIn](https://www.linkedin.com/in/hunterraustin/)
-# [Lab](https://lab.mr-hurb.com/portfolio/)
+- [LinkedIn](https://www.linkedin.com/in/hunterraustin/)
+- [Portfolio and lab](https://lab.mr-hurb.com/portfolio/)
