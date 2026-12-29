@@ -15,5 +15,5 @@ Outside work I build labs to go deeper on identity, network access control, and 
 More networking labs (segmentation, routing, switching) land here as I build them.
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/hunterraustin/)
-[Lab](https://lab.mr-hurb.com/portfolio/)
+# [LinkedIn](https://www.linkedin.com/in/hunterraustin/)
+# [Lab](https://lab.mr-hurb.com/portfolio/)
